@@ -1,0 +1,6 @@
+{
+  "name": "RoundCraft",
+  "description": "Build tailored company aptitude rounds, generate requirement-matched questions, author custom questions, and run timed candidate tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
